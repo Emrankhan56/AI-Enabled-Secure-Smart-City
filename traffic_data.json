@@ -1,0 +1,31 @@
+{
+    "last_updated": "2026-01-08 13:51:05",
+    "zones": {
+        "Zone A": {
+            "Signal 1": {
+                "vehicles": 75,
+                "level": "High"
+            },
+            "Signal 2": {
+                "vehicles": 17,
+                "level": "Low"
+            }
+        },
+        "Zone B": {
+            "Signal 3": {
+                "vehicles": 16,
+                "level": "Low"
+            },
+            "Signal 4": {
+                "vehicles": 90,
+                "level": "High"
+            }
+        },
+        "Zone C": {
+            "Signal 5": {
+                "vehicles": 23,
+                "level": "Low"
+            }
+        }
+    }
+}

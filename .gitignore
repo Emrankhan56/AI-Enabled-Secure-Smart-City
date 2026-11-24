@@ -1,0 +1,13 @@
+# Virtual Environments
+venv/
+env/
+
+# Local Database
+db.sqlite3
+
+# Compiled Python Files
+__pycache__/
+*.py[cod]
+
+# Environment Variables & Secrets
+.env
